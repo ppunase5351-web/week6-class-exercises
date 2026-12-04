@@ -1,0 +1,19 @@
+extends layout
+
+block content
+  section#listing
+    if registrations.length
+      table.listing-table
+        tr
+          th Name
+          th Email
+          th Username
+          th Password
+        each registration in registrations
+          tr
+            td= registration.name
+            td= registration.email
+            td= registration.username
+            td= registration.password
+    else
+      p No registrations yet :(

@@ -1,0 +1,16 @@
+- data = data || {}
+
+form.form-registration(action='/register' method='POST' novalidate)
+  label(for='name') Name:
+  input#name(type='text' name='name' value=data.name)
+
+  label(for='email') Email:
+  input#email(type='email' name='email' value=data.email)
+
+  label(for='username') Username:
+  input#username(type='text' name='username' value=data.username)
+
+  label(for='password') Password:
+  input#password(type='password' name='password')
+
+  input(type='submit' value='Register')
